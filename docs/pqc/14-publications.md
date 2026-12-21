@@ -39,10 +39,10 @@ architectures for post-quantum EVM ecosystems.
 
 | Author | Affiliation | ORCID |
 |---|---|---|
-| R. Fava | Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brazil | [0000-0003-0012-4284](https://orcid.org/0000-0003-0012-4284) |
+| R. Fava | Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brazil | [0000-0003-3649-755X](https://orcid.org/0000-0003-3649-755X) |
 | L. Rosendo | Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brazil | [0009-0006-6342-6940](https://orcid.org/0009-0006-6342-6940) |
 | J. Petry | Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brazil | [0009-0001-4452-1073](https://orcid.org/0009-0001-4452-1073) |
-| R. Fontes | Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brazil | [0000-0003-3649-755X](https://orcid.org/0000-0003-3649-755X) |
+| R. Fontes | Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brazil | [0000-0003-0012-4284](https://orcid.org/0000-0003-0012-4284) |
 | A. Cruz | Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brazil | [0000-0003-1505-352X](https://orcid.org/0000-0003-1505-352X) |
 | A.F.P. dos Santos | Instituto Militar de Engenharia (IME), Rio de Janeiro, RJ, Brazil | [0000-0002-6754-4809](https://orcid.org/0000-0002-6754-4809) |
 | J.B.S. Dantas | Venturus Centro de Inovação Tecnológica, Campinas, SP, Brazil | [0009-0007-7477-7081](https://orcid.org/0009-0007-7477-7081) |
