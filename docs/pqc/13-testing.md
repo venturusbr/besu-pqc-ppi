@@ -1,4 +1,4 @@
-[🏠 Index](README.md) · [⚡ Quick start](00-quick-start.md) · [← Previous: Metrics and performance](12-metrics-and-performance.md) · [Next: Index →](README.md)
+[🏠 Index](README.md) · [⚡ Quick start](00-quick-start.md) · [← Previous: Metrics and performance](12-metrics-and-performance.md) · [Next: Publications →](14-publications.md)
 
 ---
 
@@ -102,4 +102,4 @@ The fork is based on Besu **26.1.0**. Upstream release notes up to that version 
 
 ---
 
-[🏠 Index](README.md) · [⚡ Quick start](00-quick-start.md) · [← Previous: Metrics and performance](12-metrics-and-performance.md) · [Next: Index →](README.md)
+[🏠 Index](README.md) · [⚡ Quick start](00-quick-start.md) · [← Previous: Metrics and performance](12-metrics-and-performance.md) · [Next: Publications →](14-publications.md)
