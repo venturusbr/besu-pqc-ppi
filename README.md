@@ -10,6 +10,7 @@ permissioned Ethereum networks for the arrival of quantum computers that can bre
 
 - ⚡ **[Quick start](docs/pqc/00-quick-start.md)**: build, start a four-validator network and send a post-quantum transaction
 - 📖 **[Fork documentation](docs/pqc/README.md)**: architecture, cryptography, transactions, consensus, networking, APIs, security, configuration and usage
+- 📄 **[Publications](docs/pqc/14-publications.md)**: academic articles (SBSeg 2026, WPMC 2026) and the technical reports of the project
 - 🧰 Companion projects: [besu-qbft](https://github.com/venturusbr/besu-qbft) (network scripts) and
   [besu-flex-wallet-ppi](https://github.com/venturusbr/besu-flex-wallet-ppi) (post-quantum wallet)
 

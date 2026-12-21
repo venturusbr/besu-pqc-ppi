@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" role="img" aria-labelledby="t d">
+<title id="t">Total gas per dsaType</title>
+<desc id="d">SECP256K1: fixed 16 960, CPU 3 000, bytes 1 040, total 21 000 gas; SECP256R1: fixed 16 960, CPU 13 629, bytes 1 040, total 31 629 gas; MLDSA44: fixed 16 960, CPU 5 881, bytes 59 712, total 82 553 gas; MLDSA65: fixed 16 960, CPU 8 911, bytes 84 176, total 110 047 gas; MLDSA87: fixed 16 960, CPU 14 583, bytes 115 504, total 147 047 gas; FALCON512: fixed 16 960, CPU 3 183, bytes 26 368, total 46 511 gas; SECP256K1-MLDSA44: fixed 16 960, CPU 8 390, bytes 60 752, total 86 102 gas; SECP256K1-FALCON512: fixed 16 960, CPU 6 001, bytes 27 408, total 50 369 gas</desc>
+<style>
+  text { font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1b; }
+  .title { font-size: 16px; font-weight: 600; }
+  .label, .total { font-weight: 600; }
+  .tick { font-size: 11px; fill: #6b6b66; }
+  .grid { stroke: #e2e1dc; stroke-width: 1; }
+  .base { fill: #8c8b85; } .cpu { fill: #e0703a; } .bytes { fill: #2f5bd3; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #ecebe6; } .tick { fill: #9c9b94; } .grid { stroke: #34332f; }
+    .base { fill: #6e6d67; } .cpu { fill: #ec8a59; } .bytes { fill: #6f8fec; }
+  }
+</style>
+<text class="title" x="180" y="28">Total gas per dsaType</text>
+<line class="grid" x1="180.0" y1="62" x2="180.0" y2="326"/>
+<text class="tick" x="180.0" y="56" text-anchor="middle">0</text>
+<line class="grid" x1="280.0" y1="62" x2="280.0" y2="326"/>
+<text class="tick" x="280.0" y="56" text-anchor="middle">25 000</text>
+<line class="grid" x1="380.0" y1="62" x2="380.0" y2="326"/>
+<text class="tick" x="380.0" y="56" text-anchor="middle">50 000</text>
+<line class="grid" x1="480.0" y1="62" x2="480.0" y2="326"/>
+<text class="tick" x="480.0" y="56" text-anchor="middle">75 000</text>
+<line class="grid" x1="580.0" y1="62" x2="580.0" y2="326"/>
+<text class="tick" x="580.0" y="56" text-anchor="middle">100 000</text>
+<line class="grid" x1="680.0" y1="62" x2="680.0" y2="326"/>
+<text class="tick" x="680.0" y="56" text-anchor="middle">125 000</text>
+<line class="grid" x1="780.0" y1="62" x2="780.0" y2="326"/>
+<text class="tick" x="780.0" y="56" text-anchor="middle">150 000</text>
+<text class="label" x="170" y="90.5" text-anchor="end">SECP256K1</text>
+<rect class="base" x="180.0" y="76.0" width="67.8" height="20"><title>SECP256K1, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="76.0" width="12.0" height="20"><title>SECP256K1, CPU: 3 000 gas</title></rect>
+<rect class="bytes" x="259.8" y="76.0" width="4.2" height="20"><title>SECP256K1, bytes: 1 040 gas</title></rect>
+<text class="total" x="272.0" y="90.5">21 000</text>
+<text class="label" x="170" y="122.5" text-anchor="end">SECP256R1</text>
+<rect class="base" x="180.0" y="108.0" width="67.8" height="20"><title>SECP256R1, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="108.0" width="54.5" height="20"><title>SECP256R1, CPU: 13 629 gas</title></rect>
+<rect class="bytes" x="302.4" y="108.0" width="4.2" height="20"><title>SECP256R1, bytes: 1 040 gas</title></rect>
+<text class="total" x="314.5" y="122.5">31 629</text>
+<text class="label" x="170" y="154.5" text-anchor="end">MLDSA44</text>
+<rect class="base" x="180.0" y="140.0" width="67.8" height="20"><title>MLDSA44, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="140.0" width="23.5" height="20"><title>MLDSA44, CPU: 5 881 gas</title></rect>
+<rect class="bytes" x="271.4" y="140.0" width="238.8" height="20"><title>MLDSA44, bytes: 59 712 gas</title></rect>
+<text class="total" x="518.2" y="154.5">82 553</text>
+<text class="label" x="170" y="186.5" text-anchor="end">MLDSA65</text>
+<rect class="base" x="180.0" y="172.0" width="67.8" height="20"><title>MLDSA65, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="172.0" width="35.6" height="20"><title>MLDSA65, CPU: 8 911 gas</title></rect>
+<rect class="bytes" x="283.5" y="172.0" width="336.7" height="20"><title>MLDSA65, bytes: 84 176 gas</title></rect>
+<text class="total" x="628.2" y="186.5">110 047</text>
+<text class="label" x="170" y="218.5" text-anchor="end">MLDSA87</text>
+<rect class="base" x="180.0" y="204.0" width="67.8" height="20"><title>MLDSA87, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="204.0" width="58.3" height="20"><title>MLDSA87, CPU: 14 583 gas</title></rect>
+<rect class="bytes" x="306.2" y="204.0" width="462.0" height="20"><title>MLDSA87, bytes: 115 504 gas</title></rect>
+<text class="total" x="776.2" y="218.5">147 047</text>
+<text class="label" x="170" y="250.5" text-anchor="end">FALCON512</text>
+<rect class="base" x="180.0" y="236.0" width="67.8" height="20"><title>FALCON512, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="236.0" width="12.7" height="20"><title>FALCON512, CPU: 3 183 gas</title></rect>
+<rect class="bytes" x="260.6" y="236.0" width="105.5" height="20"><title>FALCON512, bytes: 26 368 gas</title></rect>
+<text class="total" x="374.0" y="250.5">46 511</text>
+<text class="label" x="170" y="282.5" text-anchor="end">SECP256K1-MLDSA44</text>
+<rect class="base" x="180.0" y="268.0" width="67.8" height="20"><title>SECP256K1-MLDSA44, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="268.0" width="33.6" height="20"><title>SECP256K1-MLDSA44, CPU: 8 390 gas</title></rect>
+<rect class="bytes" x="281.4" y="268.0" width="243.0" height="20"><title>SECP256K1-MLDSA44, bytes: 60 752 gas</title></rect>
+<text class="total" x="532.4" y="282.5">86 102</text>
+<text class="label" x="170" y="314.5" text-anchor="end">SECP256K1-FALCON512</text>
+<rect class="base" x="180.0" y="300.0" width="67.8" height="20"><title>SECP256K1-FALCON512, fixed: 16 960 gas</title></rect>
+<rect class="cpu" x="247.8" y="300.0" width="24.0" height="20"><title>SECP256K1-FALCON512, CPU: 6 001 gas</title></rect>
+<rect class="bytes" x="271.8" y="300.0" width="109.6" height="20"><title>SECP256K1-FALCON512, bytes: 27 408 gas</title></rect>
+<text class="total" x="389.5" y="314.5">50 369</text>
+<rect class="base" x="180" y="350" width="12" height="12" rx="2"/>
+<text x="198" y="361">fixed 16 960</text>
+<rect class="cpu" x="312" y="350" width="12" height="12" rx="2"/>
+<text x="330" y="361">CPU gas</text>
+<rect class="bytes" x="408" y="350" width="12" height="12" rx="2"/>
+<text x="426" y="361">signature and key bytes</text>
+</svg>

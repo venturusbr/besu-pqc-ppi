@@ -29,7 +29,7 @@ This documentation covers only what differs from upstream Besu. For everything e
 | Networking | Node IDs, discovery (discv4) packets and node records (ENR) are signed with the node's DSA | [Networking](06-networking.md) |
 | JSON-RPC | The new `VNT` namespace with `vnt_getAccountsSupportedDSAs`; transaction objects gain `dsaType` and `publicKey` | [JSON-RPC API](07-json-rpc-api.md) |
 | Configuration | New options flags `--node-dsa` and `--accounts-supported-dsas` | [Configuration](10-configuration.md) |
-| Tooling | Signature metrics and a microbenchmark that expresses verification cost in gas | [Metrics and performance](12-metrics-and-performance.md) |
+| Tooling | Signature metrics and a microbenchmark that expresses verification cost in gas, with [reference results](12-metrics-and-performance.md#reference-results) | [Metrics and performance](12-metrics-and-performance.md) |
 
 ## Table of contents
 
@@ -52,6 +52,7 @@ This documentation covers only what differs from upstream Besu. For everything e
     2. [Sending transactions](11-usage/sending-transactions.md)
 12. [Metrics and performance](12-metrics-and-performance.md): metrics and the DSA microbenchmark
 13. [Testing and compatibility](13-testing.md): test suites and upstream compatibility
+14. [Publications](14-publications.md): academic articles and the project reports
 
 Each page has a navigation bar at the top and the bottom. Follow **Next →** to read the documentation in order.
 

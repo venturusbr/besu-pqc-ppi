@@ -266,6 +266,9 @@ base cost = 21 000 - 3 000 - 65 x 16 + CPU gas + 16 x (signature bytes + key byt
   length (752 bytes for Falcon-512, whose signatures vary), and the key only when the transaction carries it (see
   [The public key field](#the-public-key-field)).
 
+The measurements and the term-by-term breakdown behind each price are in
+[Metrics and performance → Reference results](12-metrics-and-performance.md#reference-results).
+
 The base cost is fixed per `dsaType`, not computed from the actual bytes, so it is known before signing: the gas limit
 is part of what gets signed. A flexible `SECP256K1` transaction costs exactly 21 000, like a standard one. Set the gas
 limit of a flexible transaction from this table: a transfer signed with `SECP256K1-MLDSA44` needs at least 86 102 gas.

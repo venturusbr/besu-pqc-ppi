@@ -123,6 +123,58 @@ minutes. Run it on an idle machine.
 All algorithms are measured in the same run, so load on the machine mostly cancels out in the relative columns. Prefer
 `gas (relative)` or `conserv. (rel.)` when comparing algorithms or proposing prices.
 
+### Reference results
+
+The run below, of 6 November 2026, is the one the [base costs](04-transactions.md#gas) in
+`PragueGasCalculator#dsaBaseCost` come from.
+
+| Setting | Value |
+|---|---|
+| Baseline (`SECP256K1`) | 40.278 µs/op |
+| `SECP256K1` / `SECP256R1` | native implementations |
+| Iterations | 3 forks × 10 × 1 s (warm-up 5 × 1 s) |
+| JVM | OpenJDK 64-Bit Server VM 21.0.12.1+1-1-24.04.4-Ubuntu |
+| JMH | 1.37 |
+| Machine | Linux amd64, Intel Core Ultra 7 165U, 14 CPUs |
+
+#### Measurements
+
+`± error` is the half-width of the 99.9 % confidence interval.
+
+| `dsaType` | time (µs/op) | ± error | min – max | ratio | gas (relative) | conserv. (rel.) | gas (absolute) |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| **`SECP256K1`** (baseline) | 40.278 | 1.500 (3.7 %) | 36.0 – 44.3 | 1.00 | 3 000 | 3 233 | 4 028 |
+| `SECP256R1` | 182.973 | 4.808 (2.6 %) | 173.4 – 194.4 | 4.54 | 13 629 | 14 528 | 18 298 |
+| `MLDSA44` | 78.949 | 2.580 (3.3 %) | 73.8 – 87.6 | 1.96 | 5 881 | 6 308 | 7 895 |
+| `MLDSA65` | 119.633 | 1.006 (0.8 %) | 117.1 – 123.9 | 2.97 | 8 911 | 9 334 | 11 964 |
+| `MLDSA87` | 195.789 | 1.478 (0.8 %) | 191.7 – 202.6 | 4.86 | 14 583 | 15 262 | 19 579 |
+| `FALCON512` | 42.731 | 1.252 (2.9 %) | 40.6 – 51.3 | 1.06 | 3 183 | 3 403 | 4 274 |
+| `SECP256K1-MLDSA44` | 112.638 | 1.861 (1.7 %) | 108.2 – 118.3 | 2.80 | 8 390 | 8 859 | 11 264 |
+| `SECP256K1-FALCON512` | 80.560 | 3.836 (4.8 %) | 76.6 – 109.5 | 2.00 | 6 001 | 6 530 | 8 056 |
+
+`gas (absolute)` = 4 028 gas × ratio, where 4 028 gas = 40.278 µs/op at 100 Mgas/s on this machine.
+
+#### Total gas per `dsaType`
+
+The base cost each flexible transaction pays, `16 960 + gas (relative) + 16 × (signature bytes + key bytes)` (see
+[Gas](04-transactions.md#gas) for each term). Most of it pays for the bytes the transaction carries, not for the CPU.
+
+| `dsaType` | sig bytes | key bytes | fixed | CPU gas | bytes gas | **total gas** |
+|---|--:|--:|--:|--:|--:|--:|
+| `SECP256K1` | 65 | 0 | 16 960 | 3 000 | 1 040 | **21 000** |
+| `SECP256R1` | 65 | 0 | 16 960 | 13 629 | 1 040 | **31 629** |
+| `MLDSA44` | 2 420 | 1 312 | 16 960 | 5 881 | 59 712 | **82 553** |
+| `MLDSA65` | 3 309 | 1 952 | 16 960 | 8 911 | 84 176 | **110 047** |
+| `MLDSA87` | 4 627 | 2 592 | 16 960 | 14 583 | 115 504 | **147 047** |
+| `FALCON512` | 752 (max) | 896 | 16 960 | 3 183 | 26 368 | **46 511** |
+| `SECP256K1-MLDSA44` | 2 485 | 1 312 | 16 960 | 8 390 | 60 752 | **86 102** |
+| `SECP256K1-FALCON512` | 817 (max) | 896 | 16 960 | 6 001 | 27 408 | **50 369** |
+
+![Total gas per dsaType: fixed 16 960, CPU gas and signature and key bytes, stacked](images/signature-gas.svg)
+
+Calldata, access list, code delegations and contract creation are
+not included: they are charged as for any other transaction.
+
 ## Performance design
 
 Measures taken so that post-quantum verification can run on every node and at every stage (see
