@@ -111,23 +111,27 @@ reports may contain outdated information; where they differ from this documentat
 
 | Milestone | Report (pt-BR) | In English | Download |
 |---|---|---|---|
-| M1.1 | Planejamento da plataforma | Platform planning | [PDF, 0.5 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_1_planejamento_da_plataforma_relatorio_tecnico.pdf) |
+| M1.1 | Planejamento da plataforma, versão 1 | Platform planning, version 1 | [PDF, 0.4 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_1_planejamento_da_plataforma_relatorio_tecnico_v1.pdf) |
+| M1.1 | Planejamento da plataforma, versão 2 | Platform planning, version 2 | [PDF, 0.5 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_1_planejamento_da_plataforma_relatorio_tecnico_v2.pdf) |
 | M1.2 | Infraestrutura de hardware | Hardware infrastructure | [PDF, 11.1 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_2_infraestrutura_hardware.pdf) |
 | M1.3 | Avaliação das características fundamentais do CRYSTALS-Dilithium | Fundamentals of CRYSTALS-Dilithium (ML-DSA) | [PDF, 1.4 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_3_avaliacao_das_caracteristicas_fundamentais_do_crystals_dilithium_relatorio_tecnico.pdf) |
 | M1.4 | Avaliação das características fundamentais do Falcon | Fundamentals of Falcon | [PDF, 0.6 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_4_avaliacao_das_caracteristicas_fundamentais_do_falcon_relatorio_tecnico.pdf) |
 | M1.5 | Avaliação de certificados e processos de assinatura híbrida | Certificates and hybrid signature processes | [PDF, 8.1 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_5_avaliacao_de_certificados_e_processos_de_assinatura_hibrida.pdf) |
-| M1.6 | Minicurso: computação quântica e criptografia pós-quântica | Short course: quantum computing and post-quantum cryptography | [PDF, 4.0 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_6_minicurso_computacao_quantica_e_criptografia_pos_quantica.pdf) |
+| M1.6 | Minicurso: computação quântica e criptografia pós-quântica, turma 1 | Short course: quantum computing and post-quantum cryptography, class 1 | [PDF, 3.9 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_6_minicurso_computacao_quantica_e_criptografia_pos_quantica_turma_1.pdf) |
+| M1.6 | Minicurso: computação quântica e criptografia pós-quântica, turmas 1 e 2 | Short course: quantum computing and post-quantum cryptography, classes 1 and 2 | [PDF, 3.9 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m1_6_minicurso_computacao_quantica_e_criptografia_pos_quantica_turmas_1_e_2.pdf) |
 | M2.1 | Configuração do ambiente de desenvolvimento | Development environment set-up | [PDF, 3.3 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_1_configuracao_do_ambiente_de_desenvolvimento.pdf) |
-| M2.2 | Integração dos algoritmos de PQC ao código-fonte da blockchain | Integrating the PQC algorithms into the blockchain source code | [PDF, 8.8 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_2_integracao_dos_algoritmos_de_PQC_ao_codigo_fonte_da_blockchain.pdf) |
+| M2.2 | Integração dos algoritmos de PQC ao código-fonte da blockchain, etapa 1 | Integrating the PQC algorithms into the blockchain source code, stage 1 | [PDF, 5.2 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_2_integracao_dos_algoritmos_de_PQC_ao_codigo_fonte_da_blockchain_etapa_1.pdf) |
+| M2.2 | Integração dos algoritmos de PQC ao código-fonte da blockchain, etapa 2 | Integrating the PQC algorithms into the blockchain source code, stage 2 | [PDF, 8.8 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_2_integracao_dos_algoritmos_de_PQC_ao_codigo_fonte_da_blockchain_etapa_2.pdf) |
 | M2.3 | Lançamento do protótipo | Prototype launch | [PDF, 1.8 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_3_lancamento_prototipo.pdf) |
 | M2.5 | Simulador Drex | Drex simulator | [PDF, 7.2 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_5_simulador_drex.pdf) |
 | M2.6 | Carteira digital | Digital wallet | [PDF, 0.8 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_6_carteira_digital.pdf) |
 | M2.7 | Desenvolvimento, etapa 1 | Development, stage 1 | [PDF, 1.4 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_7_desenvolvimento_etapa_1.pdf) |
 | M2.7 | Desenvolvimento, etapa 2 | Development, stage 2 | [PDF, 1.4 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_7_desenvolvimento_etapa_2.pdf) |
 | M2.7 | Desenvolvimento, etapa 3 | Development, stage 3 | [PDF, 1.0 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m2_7_desenvolvimento_etapa_3.pdf) |
-| M3.1 | Disponibilização | Making the results available | *in preparation* |
-| M3.2 | Workshops | Workshops | *in preparation* |
-| M3.3 | Relatório final | Final report | *in preparation* |
+| M3.1 | Disponibilização do material criado | Making the project material available | [PDF, 0.9 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m3_1_disponibilizacao.pdf) |
+| M3.2 | Workshops, turma 1 | Workshops, class 1 | [PDF, 4.2 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m3_2_workshop_turma_1.pdf) |
+| M3.2 | Workshops, turmas 1 e 2 | Workshops, classes 1 and 2 | [PDF, 8.8 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m3_2_workshop_turmas_1_e_2.pdf) |
+| M3.3 | Relatório final | Final report | [PDF, 0.5 MB](https://github.com/venturusbr/besu-pqc-ppi/releases/download/softex-reports/m3_3_relatorio_final.pdf) |
 
 This work was supported by the Ministério da Ciência, Tecnologia e Inovação (MCTI) under Law No. 8,248 of October 23,
 1991, through the PPI-SOFTEX program, coordinated by Softex, and published under PDI 19, DOU 01245.010909/2024-41.
